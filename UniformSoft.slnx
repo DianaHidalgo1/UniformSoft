@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../UniformSoft.Data/UniformSoft.Data.csproj" />
+  <Project Path="../UniformSoft.Test/UniformSoft.Test.csproj" />
   <Project Path="UniformSoft.csproj" />
 </Solution>
